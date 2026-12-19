@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subflash"
+version = "1.0.0"
+description = "Burn word-by-word animated captions onto any video from a plain .srt, with ffmpeg only."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Raaghav Arora" }]
+keywords = ["captions", "subtitles", "srt", "ffmpeg", "video", "shorts", "reels"]
+
+[project.scripts]
+subflash = "subflash:main"
+
+[tool.setuptools]
+py-modules = ["subflash"]

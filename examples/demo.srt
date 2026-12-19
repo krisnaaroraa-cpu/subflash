@@ -1,0 +1,19 @@
+1
+00:00:00,300 --> 00:00:02,100
+This is one command.
+
+2
+00:00:02,300 --> 00:00:04,500
+Plain srt in, animated captions out
+
+3
+00:00:04,700 --> 00:00:07,000
+No upload, no watermark, no account
+
+4
+00:00:07,200 --> 00:00:09,000
+ffmpeg does the burning
+
+5
+00:00:09,100 --> 00:00:09,900
+MIT licensed
