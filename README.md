@@ -103,16 +103,20 @@ $ subflash talk.mp4 talk.srt --check
 
 Over 17 characters a second, or more than 42 characters on a line, and viewers stop reading. `--check` catches it before you render.
 
-## Limits
+## What it does not do
 
-- Captions are burned in permanently. Keep the original if you might re-edit.
-- Needs an ffmpeg build with libass (the default builds from Homebrew, apt and winget all have it).
-- `--font` must be a font installed on your machine; otherwise ffmpeg substitutes one.
-- Input is `.srt` and `.vtt`. Word-level formats are not read yet.
+- **It does not transcribe.** There is no speech recognition in here. Bring your own `.srt` or `.vtt`.
+- **It does not know exact word timing.** It estimates it from line timing, so a highlight can drift on fast or uneven speech.
+- **It does not reframe.** No automatic 9:16 crop, no subject tracking. Crop first, then caption.
+- **It does not do speaker colours or animations per character.** Six whole-line presets, that is it.
+- **It does not keep captions editable in the output.** They are burned into the pixels; keep the original if you might re-edit.
+- **It needs libass.** The default ffmpeg builds from Homebrew, apt and winget all include it; some minimal builds do not.
+- **It needs the font.** `--font` must be installed on your machine, otherwise ffmpeg substitutes one.
 
 ## Made by
 
-Raaghav Arora, video editor and 3D artist in Kanpur, India - [github.com/krisnaaroraa-cpu](https://github.com/krisnaaroraa-cpu).
+Raaghav Arora, video editor and 3D artist in Kanpur, India.
+Portfolio: [krisnaaroraa-cpu.github.io](https://krisnaaroraa-cpu.github.io/) - GitHub: [krisnaaroraa-cpu](https://github.com/krisnaaroraa-cpu).
 
 Demo footage: Big Buck Bunny, (c) Blender Foundation, CC BY 3.0.
 
