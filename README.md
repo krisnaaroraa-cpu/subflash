@@ -2,6 +2,8 @@
 
 **Burn word-by-word animated captions onto any video from a plain `.srt`, in one command, with ffmpeg only.**
 
+The word timing is estimated from the subtitle's line timing, not from word-level transcriber data, so it lands close to the voice rather than frame-exact.
+
 ![subflash demo](assets/demo.gif)
 
 No account. No API key. No upload. No watermark. Your footage never leaves your machine.
